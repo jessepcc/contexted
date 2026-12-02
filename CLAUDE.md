@@ -2,6 +2,10 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Shared task route
+
+Read the root `AGENTS.md` shared task and knowledge routing section when handling persistent work. The single Beads workspace is Growth-OS, not this repo; verify its location before using `bd`. Do not load the entire Growth-OS portfolio on an unrelated startup.
+
 ## Project Overview
 
 Contexted is a peer-matching experiment built around AI memory — the living context that assistants like ChatGPT and Claude accumulate about a user over time. Users paste a memory export or excerpt, the system reads it for recurring themes and tone, then discards the raw text. Matches happen in scheduled batch "drops." Each match surfaces shared synergy points and a mutual confession prompt; once both sides respond, an anonymous chat opens. The MVP also includes a private-invite loop where successful referrals earn both sides earlier consideration in future drops.

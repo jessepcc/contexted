@@ -1,3 +1,9 @@
+## Shared task and knowledge routing
+
+Durable contexted tasks use Growth-OS's **single** Beads workspace, not a local `.beads`. On JC's Intel host, run `BEADS_DIR="$HOME/development/growth-os/.beads" bd where` before an on-demand `bd show <explicit-id>`. On another host, verify an authorized replica or use the authenticated remote Hermes route; do not assume this host's path exists. A read without sync is only a local snapshot.
+
+For task work, read `growth-os/projects/contexted/` and the [cross-repo routing guide](https://github.com/jessepcc/growth-os/blob/main/docs/cross-repo-agent-routing.md) on demand. For an authorized claim or mutation, follow Growth-OS `AGENTS.md` actor/sync rules. Do not run `bd prime`, sync, pull, commit or push automatically on ordinary startup. Beads owns tasks, Growth-OS owns shared knowledge, and this repo or its declared operational record owns source docs, content and publication receipts. Task closure does not prove deployment or posting.
+
 ## Design Context
 
 ### Users
